@@ -1,0 +1,751 @@
+000569	VMware, Inc.
+000C29	VMware, Inc.
+001C14	VMware, Inc.
+005056	VMware, Inc.
+080027	Oracle VirtualBox
+0A0027	Oracle VirtualBox
+525400	QEMU / KVM Virtual NIC
+00155D	Microsoft Hyper-V
+00163E	Xen / Xensource
+0003FF	Microsoft Corporation
+001DD8	Microsoft Corporation
+281878	Microsoft Corporation
+6045BD	Microsoft Corporation
+7C1E52	Microsoft Corporation
+B4AE2B	Microsoft Corporation
+C83F26	Microsoft Corporation
+000393	Apple, Inc.
+000A95	Apple, Inc.
+000D93	Apple, Inc.
+001124	Apple, Inc.
+001451	Apple, Inc.
+0016CB	Apple, Inc.
+0017F2	Apple, Inc.
+0019E3	Apple, Inc.
+001B63	Apple, Inc.
+001CB3	Apple, Inc.
+001E52	Apple, Inc.
+001F5B	Apple, Inc.
+0021E9	Apple, Inc.
+002312	Apple, Inc.
+002332	Apple, Inc.
+002500	Apple, Inc.
+00254B	Apple, Inc.
+002608	Apple, Inc.
+0026BB	Apple, Inc.
+040CCE	Apple, Inc.
+041552	Apple, Inc.
+087045	Apple, Inc.
+0C4DE9	Apple, Inc.
+1040F3	Apple, Inc.
+14109F	Apple, Inc.
+18AF61	Apple, Inc.
+1C1AC0	Apple, Inc.
+20C9D0	Apple, Inc.
+24A074	Apple, Inc.
+28CFDA	Apple, Inc.
+2C1F23	Apple, Inc.
+34159E	Apple, Inc.
+38C986	Apple, Inc.
+3C0754	Apple, Inc.
+40331A	Apple, Inc.
+44D884	Apple, Inc.
+48A195	Apple, Inc.
+4C57CA	Apple, Inc.
+50EA64	Apple, Inc.
+542696	Apple, Inc.
+5855CA	Apple, Inc.
+5C5948	Apple, Inc.
+60334B	Apple, Inc.
+64A3CB	Apple, Inc.
+68A86D	Apple, Inc.
+6C4008	Apple, Inc.
+705681	Apple, Inc.
+74E1B6	Apple, Inc.
+7831C1	Apple, Inc.
+7C6D62	Apple, Inc.
+80E650	Apple, Inc.
+843835	Apple, Inc.
+8863DF	Apple, Inc.
+8C2DAA	Apple, Inc.
+907240	Apple, Inc.
+94E96A	Apple, Inc.
+9801A7	Apple, Inc.
+9C207B	Apple, Inc.
+A0999B	Apple, Inc.
+A45E60	Apple, Inc.
+A82066	Apple, Inc.
+ACBC32	Apple, Inc.
+B065BD	Apple, Inc.
+B4F0AB	Apple, Inc.
+B8098A	Apple, Inc.
+BC3BAF	Apple, Inc.
+C06394	Apple, Inc.
+C42C03	Apple, Inc.
+C82A14	Apple, Inc.
+CC25EF	Apple, Inc.
+D023DB	Apple, Inc.
+D49A20	Apple, Inc.
+D83062	Apple, Inc.
+DC2B2A	Apple, Inc.
+E0ACCB	Apple, Inc.
+E4CE8F	Apple, Inc.
+E88D28	Apple, Inc.
+EC3586	Apple, Inc.
+F01898	Apple, Inc.
+F45C89	Apple, Inc.
+F81EDF	Apple, Inc.
+FC253F	Apple, Inc.
+0002B3	Intel Corporate
+000347	Intel Corporate
+000423	Intel Corporate
+0007E9	Intel Corporate
+000CF1	Intel Corporate
+000E0C	Intel Corporate
+001111	Intel Corporate
+0012F0	Intel Corporate
+001302	Intel Corporate
+001320	Intel Corporate
+0013CE	Intel Corporate
+001500	Intel Corporate
+001517	Intel Corporate
+00166F	Intel Corporate
+0016EA	Intel Corporate
+0018DE	Intel Corporate
+0019D1	Intel Corporate
+001B21	Intel Corporate
+001CBF	Intel Corporate
+001D72	Intel Corporate
+001DE0	Intel Corporate
+001E64	Intel Corporate
+001F3B	Intel Corporate
+00215C	Intel Corporate
+00216A	Intel Corporate
+0022FA	Intel Corporate
+0024D6	Intel Corporate
+0024D7	Intel Corporate
+0026C6	Intel Corporate
+0026C7	Intel Corporate
+002710	Intel Corporate
+04D4C4	Intel Corporate
+08D40C	Intel Corporate
+0C8BFD	Intel Corporate
+1002B5	Intel Corporate
+14ABC5	Intel Corporate
+183DAF	Intel Corporate
+1C1B0D	Intel Corporate
+2016B9	Intel Corporate
+247703	Intel Corporate
+28B2BD	Intel Corporate
+2C6E85	Intel Corporate
+302432	Intel Corporate
+340286	Intel Corporate
+38BA27	Intel Corporate
+3C5282	Intel Corporate
+40B034	Intel Corporate
+4851B7	Intel Corporate
+4C3488	Intel Corporate
+5076AF	Intel Corporate
+54271E	Intel Corporate
+5891CF	Intel Corporate
+5C514F	Intel Corporate
+605718	Intel Corporate
+648099	Intel Corporate
+6805CA	Intel Corporate
+6C2995	Intel Corporate
+701CE7	Intel Corporate
+74E50B	Intel Corporate
+78929C	Intel Corporate
+7C7A91	Intel Corporate
+8086F2	Intel Corporate
+843A4B	Intel Corporate
+88532E	Intel Corporate
+8C8D28	Intel Corporate
+902E16	Intel Corporate
+94659C	Intel Corporate
+984FEE	Intel Corporate
+9C4E36	Intel Corporate
+A0369F	Intel Corporate
+A402B9	Intel Corporate
+A8A159	Intel Corporate
+AC7289	Intel Corporate
+B0359F	Intel Corporate
+B4B676	Intel Corporate
+B808CF	Intel Corporate
+BC7737	Intel Corporate
+C0B6F9	Intel Corporate
+C48E8F	Intel Corporate
+C85B76	Intel Corporate
+CC2F71	Intel Corporate
+D05099	Intel Corporate
+D43B04	Intel Corporate
+D8FC93	Intel Corporate
+DC5360	Intel Corporate
+E09467	Intel Corporate
+E4A471	Intel Corporate
+E8B1FC	Intel Corporate
+EC0E4E	Intel Corporate
+F01FAF	Intel Corporate
+F48C50	Intel Corporate
+F81654	Intel Corporate
+FC017C	Intel Corporate
+00E04C	Realtek Semiconductor Corp.
+00133B	Realtek Semiconductor Corp.
+001A4D	Realtek Semiconductor Corp.
+1C6F65	Realtek Semiconductor Corp.
+28C68E	Realtek Semiconductor Corp.
+485B39	Realtek Semiconductor Corp.
+52544C	Realtek Semiconductor Corp.
+60A44C	Realtek Semiconductor Corp.
+74D435	Realtek Semiconductor Corp.
+80FA5B	Realtek Semiconductor Corp.
+B42E99	Realtek Semiconductor Corp.
+D8CB8A	Realtek Semiconductor Corp.
+E0D55E	Realtek Semiconductor Corp.
+001018	Broadcom
+000AF7	Broadcom
+001BE9	Broadcom
+00037F	Atheros Communications, Inc.
+001374	Atheros Communications, Inc.
+0015AF	AzureWave / Qualcomm
+000CE7	MediaTek Inc.
+00065B	Dell Inc.
+000874	Dell Inc.
+000BDB	Dell Inc.
+000D56	Dell Inc.
+001143	Dell Inc.
+00123F	Dell Inc.
+001372	Dell Inc.
+001422	Dell Inc.
+0015C5	Dell Inc.
+00188B	Dell Inc.
+001AA0	Dell Inc.
+001D09	Dell Inc.
+001E4F	Dell Inc.
+002170	Dell Inc.
+00219B	Dell Inc.
+002219	Dell Inc.
+0024E8	Dell Inc.
+002564	Dell Inc.
+0026B9	Dell Inc.
+14FEB5	Dell Inc.
+180373	Dell Inc.
+18A99B	Dell Inc.
+24B6FD	Dell Inc.
+3417EB	Dell Inc.
+44A842	Dell Inc.
+549F35	Dell Inc.
+74867A	Dell Inc.
+782BCB	Dell Inc.
+842B2B	Dell Inc.
+90B11C	Dell Inc.
+A41F72	Dell Inc.
+B083FE	Dell Inc.
+B8AC6F	Dell Inc.
+BC305B	Dell Inc.
+C81F66	Dell Inc.
+D067E5	Dell Inc.
+D4AE52	Dell Inc.
+D4BED9	Dell Inc.
+E4F004	Dell Inc.
+F01FAF	Dell Inc.
+F8BC12	Dell Inc.
+0001E6	Hewlett Packard
+000802	Hewlett Packard
+000B82	Hewlett Packard
+000BCD	Hewlett Packard
+000D9D	Hewlett Packard
+000E7F	Hewlett Packard
+000F20	Hewlett Packard
+001083	Hewlett Packard
+00110A	Hewlett Packard
+001279	Hewlett Packard
+001321	Hewlett Packard
+001438	Hewlett Packard
+001560	Hewlett Packard
+001635	Hewlett Packard
+001708	Hewlett Packard
+0017A4	Hewlett Packard
+001871	Hewlett Packard
+0018FE	Hewlett Packard
+0019BB	Hewlett Packard
+001A4B	Hewlett Packard
+001B78	Hewlett Packard
+001CC4	Hewlett Packard
+001E0B	Hewlett Packard
+001F29	Hewlett Packard
+00215A	Hewlett Packard
+002264	Hewlett Packard
+00237D	Hewlett Packard
+002481	Hewlett Packard
+0025B3	Hewlett Packard
+002655	Hewlett Packard
+10604B	Hewlett Packard
+1458D0	Hewlett Packard
+18A905	Hewlett Packard
+2C4138	Hewlett Packard
+3C4A92	Hewlett Packard
+3CD92B	Hewlett Packard
+5CB901	Hewlett Packard
+68B599	Hewlett Packard
+705A0F	Hewlett Packard
+80C16E	Hewlett Packard
+9C8E99	Hewlett Packard
+A0D3C1	Hewlett Packard
+B499BA	Hewlett Packard
+C8CB9E	Hewlett Packard
+D48564	Hewlett Packard
+E83935	Hewlett Packard
+EC8EB5	Hewlett Packard
+F4CE46	Hewlett Packard
+000629	IBM Corp
+00096B	IBM Corp
+001125	IBM Corp
+00145E	IBM Corp
+001641	Lenovo
+001A6B	Lenovo
+001E37	Lenovo
+002186	Lenovo
+00237E	Lenovo
+207693	Lenovo
+28D244	Lenovo
+507B9D	Lenovo
+54EE75	Lenovo
+60D9C7	Lenovo
+68F728	Lenovo
+705AB6	Lenovo
+8C1645	Lenovo
+98FA9B	Lenovo
+C85B76	Lenovo
+E89D87	Lenovo
+F0DEF1	Lenovo
+000C6E	ASUSTek Computer Inc.
+000EA6	ASUSTek Computer Inc.
+00112F	ASUSTek Computer Inc.
+0013D4	ASUSTek Computer Inc.
+0015F2	ASUSTek Computer Inc.
+001731	ASUSTek Computer Inc.
+001A92	ASUSTek Computer Inc.
+001D60	ASUSTek Computer Inc.
+001E8C	ASUSTek Computer Inc.
+001FC6	ASUSTek Computer Inc.
+002215	ASUSTek Computer Inc.
+002354	ASUSTek Computer Inc.
+00248C	ASUSTek Computer Inc.
+002618	ASUSTek Computer Inc.
+049226	ASUSTek Computer Inc.
+08606E	ASUSTek Computer Inc.
+10BF48	ASUSTek Computer Inc.
+14DDA9	ASUSTek Computer Inc.
+1C872C	ASUSTek Computer Inc.
+20CF30	ASUSTek Computer Inc.
+2C4D54	ASUSTek Computer Inc.
+2CFDA1	ASUSTek Computer Inc.
+3085A9	ASUSTek Computer Inc.
+382C4A	ASUSTek Computer Inc.
+40167E	ASUSTek Computer Inc.
+485B39	ASUSTek Computer Inc.
+50465D	ASUSTek Computer Inc.
+5404A6	ASUSTek Computer Inc.
+6045CB	ASUSTek Computer Inc.
+708BCD	ASUSTek Computer Inc.
+74D02B	ASUSTek Computer Inc.
+88D7F6	ASUSTek Computer Inc.
+90E6BA	ASUSTek Computer Inc.
+AC9E17	ASUSTek Computer Inc.
+B06EBF	ASUSTek Computer Inc.
+BC5FF4	ASRock Incorporation
+D05099	ASRock Incorporation
+001D7D	GIGA-BYTE TECHNOLOGY CO.,LTD.
+00241D	GIGA-BYTE TECHNOLOGY CO.,LTD.
+18C04D	GIGA-BYTE TECHNOLOGY CO.,LTD.
+1C1B0D	GIGA-BYTE TECHNOLOGY CO.,LTD.
+408D5C	GIGA-BYTE TECHNOLOGY CO.,LTD.
+50E549	GIGA-BYTE TECHNOLOGY CO.,LTD.
+74D435	GIGA-BYTE TECHNOLOGY CO.,LTD.
+902B34	GIGA-BYTE TECHNOLOGY CO.,LTD.
+B42E99	GIGA-BYTE TECHNOLOGY CO.,LTD.
+0019DB	Micro-Star INT'L CO., LTD. (MSI)
+002185	Micro-Star INT'L CO., LTD. (MSI)
+448A5B	Micro-Star INT'L CO., LTD. (MSI)
+4CCC6A	Micro-Star INT'L CO., LTD. (MSI)
+D8CB8A	Micro-Star INT'L CO., LTD. (MSI)
+00000C	Cisco Systems, Inc.
+000142	Cisco Systems, Inc.
+000143	Cisco Systems, Inc.
+000196	Cisco Systems, Inc.
+000197	Cisco Systems, Inc.
+000216	Cisco Systems, Inc.
+000217	Cisco Systems, Inc.
+00024A	Cisco Systems, Inc.
+00024B	Cisco Systems, Inc.
+00036B	Cisco Systems, Inc.
+000427	Cisco Systems, Inc.
+000531	Cisco Systems, Inc.
+00059A	Cisco Systems, Inc.
+000628	Cisco Systems, Inc.
+00070D	Cisco Systems, Inc.
+00097B	Cisco Systems, Inc.
+000A41	Cisco Systems, Inc.
+000B45	Cisco Systems, Inc.
+000C29	VMware, Inc.
+000C85	Cisco Systems, Inc.
+000D28	Cisco Systems, Inc.
+000E38	Cisco Systems, Inc.
+000F23	Cisco Systems, Inc.
+001120	Cisco Systems, Inc.
+001200	Cisco Systems, Inc.
+001319	Cisco Systems, Inc.
+001469	Cisco Systems, Inc.
+00152B	Cisco Systems, Inc.
+001646	Cisco Systems, Inc.
+001794	Cisco Systems, Inc.
+001818	Cisco Systems, Inc.
+001906	Cisco Systems, Inc.
+001A2F	Cisco Systems, Inc.
+001B0C	Cisco Systems, Inc.
+001C0E	Cisco Systems, Inc.
+001D45	Cisco Systems, Inc.
+001E13	Cisco Systems, Inc.
+001F26	Cisco Systems, Inc.
+002155	Cisco Systems, Inc.
+002255	Cisco Systems, Inc.
+002304	Cisco Systems, Inc.
+002413	Cisco Systems, Inc.
+002545	Cisco Systems, Inc.
+00260A	Cisco Systems, Inc.
+00180A	Cisco Meraki
+0C8DDB	Cisco Meraki
+881544	Cisco Meraki
+E0CBBC	Cisco Meraki
+000625	Cisco-Linksys, LLC
+000C41	Cisco-Linksys, LLC
+000F66	Cisco-Linksys, LLC
+001217	Cisco-Linksys, LLC
+001310	Cisco-Linksys, LLC
+0014BF	Cisco-Linksys, LLC
+0016B6	Cisco-Linksys, LLC
+001839	Cisco-Linksys, LLC
+0018F8	Cisco-Linksys, LLC
+001A70	Cisco-Linksys, LLC
+001C10	Cisco-Linksys, LLC
+001D7E	Cisco-Linksys, LLC
+001EE5	Cisco-Linksys, LLC
+002129	Cisco-Linksys, LLC
+00226B	Cisco-Linksys, LLC
+002369	Cisco-Linksys, LLC
+00259C	Cisco-Linksys, LLC
+00156D	Ubiquiti Inc.
+002722	Ubiquiti Inc.
+0418D6	Ubiquiti Inc.
+18E829	Ubiquiti Inc.
+245A4C	Ubiquiti Inc.
+24A43C	Ubiquiti Inc.
+44D9E7	Ubiquiti Inc.
+687251	Ubiquiti Inc.
+7483C2	Ubiquiti Inc.
+788A20	Ubiquiti Inc.
+802AA8	Ubiquiti Inc.
+B4FBE4	Ubiquiti Inc.
+DC9FDB	Ubiquiti Inc.
+E063DA	Ubiquiti Inc.
+F09FC2	Ubiquiti Inc.
+FC3497	Ubiquiti Inc.
+000C42	Routerboard.com (MikroTik)
+085531	Routerboard.com (MikroTik)
+18FD74	Routerboard.com (MikroTik)
+2CC81B	Routerboard.com (MikroTik)
+488F5A	Routerboard.com (MikroTik)
+4C5E0C	Routerboard.com (MikroTik)
+64D154	Routerboard.com (MikroTik)
+6C3B6B	Routerboard.com (MikroTik)
+744D28	Routerboard.com (MikroTik)
+B869F4	Routerboard.com (MikroTik)
+CC2DE0	Routerboard.com (MikroTik)
+D4CA6D	Routerboard.com (MikroTik)
+E48D8C	Routerboard.com (MikroTik)
+0019E0	TP-Link Technologies Co., Ltd.
+001D0F	TP-Link Technologies Co., Ltd.
+002127	TP-Link Technologies Co., Ltd.
+0023CD	TP-Link Technologies Co., Ltd.
+002586	TP-Link Technologies Co., Ltd.
+002719	TP-Link Technologies Co., Ltd.
+10FEED	TP-Link Technologies Co., Ltd.
+14CC20	TP-Link Technologies Co., Ltd.
+18A6F7	TP-Link Technologies Co., Ltd.
+1C3BF3	TP-Link Technologies Co., Ltd.
+30B5C2	TP-Link Technologies Co., Ltd.
+50C7BF	TP-Link Technologies Co., Ltd.
+54C80F	TP-Link Technologies Co., Ltd.
+60E327	TP-Link Technologies Co., Ltd.
+6466B3	TP-Link Technologies Co., Ltd.
+647002	TP-Link Technologies Co., Ltd.
+704F57	TP-Link Technologies Co., Ltd.
+74DA38	TP-Link Technologies Co., Ltd.
+8416F9	TP-Link Technologies Co., Ltd.
+90F652	TP-Link Technologies Co., Ltd.
+98DED0	TP-Link Technologies Co., Ltd.
+A0F3C1	TP-Link Technologies Co., Ltd.
+AC84C6	TP-Link Technologies Co., Ltd.
+B0487A	TP-Link Technologies Co., Ltd.
+B09575	TP-Link Technologies Co., Ltd.
+C025E9	TP-Link Technologies Co., Ltd.
+C4E984	TP-Link Technologies Co., Ltd.
+D807B6	TP-Link Technologies Co., Ltd.
+E894F6	TP-Link Technologies Co., Ltd.
+EC086B	TP-Link Technologies Co., Ltd.
+F4F26D	TP-Link Technologies Co., Ltd.
+F81A67	TP-Link Technologies Co., Ltd.
+00095B	NETGEAR
+000FB5	NETGEAR
+00146C	NETGEAR
+00184D	NETGEAR
+001B2F	NETGEAR
+001E2A	NETGEAR
+001F33	NETGEAR
+00223F	NETGEAR
+0024B2	NETGEAR
+0026F2	NETGEAR
+08BD43	NETGEAR
+100D7F	NETGEAR
+204E7F	NETGEAR
+28C68E	NETGEAR
+30469A	NETGEAR
+4494FC	NETGEAR
+6CB0CE	NETGEAR
+841B5E	NETGEAR
+9C3DCF	NETGEAR
+A021B7	NETGEAR
+A42B8C	NETGEAR
+B07FB9	NETGEAR
+C03F0E	NETGEAR
+C40415	NETGEAR
+E0469A	NETGEAR
+E091F5	NETGEAR
+00055D	D-Link Corporation
+000D88	D-Link Corporation
+000F3D	D-Link Corporation
+001195	D-Link Corporation
+001346	D-Link Corporation
+0015E9	D-Link Corporation
+00179A	D-Link Corporation
+00195B	D-Link Corporation
+001B11	D-Link Corporation
+001CF0	D-Link Corporation
+001E58	D-Link Corporation
+002191	D-Link Corporation
+0022B0	D-Link Corporation
+002401	D-Link Corporation
+00265A	D-Link Corporation
+14D64D	D-Link Corporation
+1C7EE5	D-Link Corporation
+28107B	D-Link Corporation
+340804	D-Link Corporation
+78542E	D-Link Corporation
+9094E4	D-Link Corporation
+B8A386	D-Link Corporation
+C8BE19	D-Link Corporation
+F07D68	D-Link Corporation
+00040E	AVM GmbH (FRITZ!Box)
+00150C	AVM GmbH (FRITZ!Box)
+001A4F	AVM GmbH (FRITZ!Box)
+001C4A	AVM GmbH (FRITZ!Box)
+001F3F	AVM GmbH (FRITZ!Box)
+0024FE	AVM GmbH (FRITZ!Box)
+0896D7	AVM GmbH (FRITZ!Box)
+246511	AVM GmbH (FRITZ!Box)
+2C3AFD	AVM GmbH (FRITZ!Box)
+3431C4	AVM GmbH (FRITZ!Box)
+3810D5	AVM GmbH (FRITZ!Box)
+3CA62F	AVM GmbH (FRITZ!Box)
+444E6D	AVM GmbH (FRITZ!Box)
+5C4979	AVM GmbH (FRITZ!Box)
+74427F	AVM GmbH (FRITZ!Box)
+9C80DF	AVM GmbH (FRITZ!Box)
+BC0543	AVM GmbH (FRITZ!Box)
+C02506	AVM GmbH (FRITZ!Box)
+C80E14	AVM GmbH (FRITZ!Box)
+CCCE1E	AVM GmbH (FRITZ!Box)
+DC396F	AVM GmbH (FRITZ!Box)
+E0286D	AVM GmbH (FRITZ!Box)
+28CDC1	Raspberry Pi Trading Ltd
+B827EB	Raspberry Pi Foundation
+D83ADD	Raspberry Pi Trading Ltd
+DC A632	Raspberry Pi Trading Ltd
+DCA632	Raspberry Pi Trading Ltd
+E45F01	Raspberry Pi Trading Ltd
+2CF05D	Raspberry Pi Trading Ltd
+18FE34	Espressif Inc.
+240AC4	Espressif Inc.
+246F28	Espressif Inc.
+30AEA4	Espressif Inc.
+3C71BF	Espressif Inc.
+40F520	Espressif Inc.
+5CCF7F	Espressif Inc.
+600194	Espressif Inc.
+68C63A	Espressif Inc.
+807D3A	Espressif Inc.
+840D8E	Espressif Inc.
+84CCA8	Espressif Inc.
+84F3EB	Espressif Inc.
+A020A6	Espressif Inc.
+A4CF12	Espressif Inc.
+B4E62D	Espressif Inc.
+BCFF4D	Espressif Inc.
+C44F33	Espressif Inc.
+CC50E3	Espressif Inc.
+DC4F22	Espressif Inc.
+ECFAB8	Espressif Inc.
+0000F0	Samsung Electronics Co.,Ltd
+0007AB	Samsung Electronics Co.,Ltd
+001247	Samsung Electronics Co.,Ltd
+0012FB	Samsung Electronics Co.,Ltd
+001377	Samsung Electronics Co.,Ltd
+001599	Samsung Electronics Co.,Ltd
+001632	Samsung Electronics Co.,Ltd
+0017C9	Samsung Electronics Co.,Ltd
+0018AF	Samsung Electronics Co.,Ltd
+001A8A	Samsung Electronics Co.,Ltd
+001B98	Samsung Electronics Co.,Ltd
+001D25	Samsung Electronics Co.,Ltd
+001E7D	Samsung Electronics Co.,Ltd
+002119	Samsung Electronics Co.,Ltd
+002339	Samsung Electronics Co.,Ltd
+002454	Samsung Electronics Co.,Ltd
+002566	Samsung Electronics Co.,Ltd
+002637	Samsung Electronics Co.,Ltd
+101DC0	Samsung Electronics Co.,Ltd
+183A2D	Samsung Electronics Co.,Ltd
+244B81	Samsung Electronics Co.,Ltd
+30CDA7	Samsung Electronics Co.,Ltd
+38AA3C	Samsung Electronics Co.,Ltd
+400E85	Samsung Electronics Co.,Ltd
+5001BB	Samsung Electronics Co.,Ltd
+5C0A5B	Samsung Electronics Co.,Ltd
+68EB50	Samsung Electronics Co.,Ltd
+78471D	Samsung Electronics Co.,Ltd
+8425DB	Samsung Electronics Co.,Ltd
+94350A	Samsung Electronics Co.,Ltd
+A00BBA	Samsung Electronics Co.,Ltd
+AC5F3E	Samsung Electronics Co.,Ltd
+B479A7	Samsung Electronics Co.,Ltd
+C0BD42	Samsung Electronics Co.,Ltd
+CC07AB	Samsung Electronics Co.,Ltd
+D022BE	Samsung Electronics Co.,Ltd
+E4121D	Samsung Electronics Co.,Ltd
+F409D8	Samsung Electronics Co.,Ltd
+001A11	Google, Inc.
+1C1B68	Google, Inc.
+3C5AB4	Google, Inc.
+546009	Google, Inc.
+94EB2C	Google, Inc.
+A47733	Google, Inc.
+D86C63	Google, Inc.
+F4F5D8	Google, Inc.
+F88FCA	Google, Inc.
+0C47C9	Amazon Technologies Inc.
+18742E	Amazon Technologies Inc.
+34D270	Amazon Technologies Inc.
+40B4CD	Amazon Technologies Inc.
+44650D	Amazon Technologies Inc.
+50DCE7	Amazon Technologies Inc.
+6837E9	Amazon Technologies Inc.
+74C246	Amazon Technologies Inc.
+84D6D0	Amazon Technologies Inc.
+A002DC	Amazon Technologies Inc.
+AC63BE	Amazon Technologies Inc.
+B47C9C	Amazon Technologies Inc.
+F0272D	Amazon Technologies Inc.
+FC65DE	Amazon Technologies Inc.
+009EC8	Xiaomi Communications Co Ltd
+0C1DAF	Xiaomi Communications Co Ltd
+14F65A	Xiaomi Communications Co Ltd
+286C07	Xiaomi Communications Co Ltd
+34CE00	Xiaomi Communications Co Ltd
+50642B	Xiaomi Communications Co Ltd
+640980	Xiaomi Communications Co Ltd
+742344	Xiaomi Communications Co Ltd
+7C1DD9	Xiaomi Communications Co Ltd
+8CBEBE	Xiaomi Communications Co Ltd
+98FAE3	Xiaomi Communications Co Ltd
+B0E235	Xiaomi Communications Co Ltd
+C40BCB	Xiaomi Communications Co Ltd
+D4970B	Xiaomi Communications Co Ltd
+F0B429	Xiaomi Communications Co Ltd
+F8A45F	Xiaomi Communications Co Ltd
+001882	Huawei Technologies Co.,Ltd
+001E10	Huawei Technologies Co.,Ltd
+002568	Huawei Technologies Co.,Ltd
+00259E	Huawei Technologies Co.,Ltd
+00464B	Huawei Technologies Co.,Ltd
+04C06F	Huawei Technologies Co.,Ltd
+104780	Huawei Technologies Co.,Ltd
+20F3A3	Huawei Technologies Co.,Ltd
+286ED4	Huawei Technologies Co.,Ltd
+4846FB	Huawei Technologies Co.,Ltd
+548998	Huawei Technologies Co.,Ltd
+70723C	Huawei Technologies Co.,Ltd
+80FB06	Huawei Technologies Co.,Ltd
+9C28EF	Huawei Technologies Co.,Ltd
+AC853D	Huawei Technologies Co.,Ltd
+C8D15E	Huawei Technologies Co.,Ltd
+E0247F	Huawei Technologies Co.,Ltd
+F4C714	Huawei Technologies Co.,Ltd
+00014A	Sony Corporation
+0013A9	Sony Corporation
+0019C5	Sony Corporation
+001D0D	Sony Corporation
+0024BE	Sony Corporation
+280DFC	Sony Corporation
+3017C8	Sony Corporation
+709E29	Sony Corporation
+AC9B0A	Sony Corporation
+FC0FE6	Sony Corporation
+001C62	LG Electronics
+001E75	LG Electronics
+0022A9	LG Electronics
+10683F	LG Electronics
+203DBD	LG Electronics
+388C50	LG Electronics
+64BC0C	LG Electronics
+785DC8	LG Electronics
+A816B2	LG Electronics
+C4438F	LG Electronics
+001132	Synology Incorporated
+9009D0	Synology Incorporated
+00089B	QNAP Systems, Inc.
+245EBE	QNAP Systems, Inc.
+008077	Brother Industries, LTD.
+001BA9	Brother Industries, LTD.
+30055C	Brother Industries, LTD.
+000048	Seiko Epson Corporation
+0026AB	Seiko Epson Corporation
+64EB8C	Seiko Epson Corporation
+000085	Canon Inc.
+001E8F	Canon Inc.
+180CAC	Canon Inc.
+000E58	Sonos, Inc.
+5CAAFD	Sonos, Inc.
+7828CA	Sonos, Inc.
+949F3E	Sonos, Inc.
+B8E937	Sonos, Inc.
+001788	Philips Lighting BV (Hue)
+ECB5FA	Philips Lighting BV (Hue)
+0009BF	Nintendo Co.,Ltd
+0017AB	Nintendo Co.,Ltd
+0019FD	Nintendo Co.,Ltd
+001EA9	Nintendo Co.,Ltd
+0021BD	Nintendo Co.,Ltd
+00241E	Nintendo Co.,Ltd
+34AF2C	Nintendo Co.,Ltd
+7CBB8A	Nintendo Co.,Ltd
+98B6E9	Nintendo Co.,Ltd
+CCFB65	Nintendo Co.,Ltd
+E00C7F	Nintendo Co.,Ltd
+00408C	Axis Communications AB
+ACCC8E	Axis Communications AB
+2857BE	Hangzhou Hikvision Digital Technology
+4419B6	Hangzhou Hikvision Digital Technology
+54C415	Hangzhou Hikvision Digital Technology
+BCAD28	Hangzhou Hikvision Digital Technology
+C056E3	Hangzhou Hikvision Digital Technology
